@@ -1,0 +1,44 @@
+root = true
+
+# Shared cross-stack formatting
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Java — Google Java Format owns detailed style via Spotless
+[*.java]
+indent_style = space
+indent_size = 4
+end_of_line = lf
+
+# XML / Maven POM
+[*.xml]
+indent_style = space
+indent_size = 4
+
+# Properties / YAML
+[*.{yml,yaml,properties}]
+indent_style = space
+indent_size = 2
+
+# HTML (Thymeleaf templates)
+[*.html]
+indent_style = space
+indent_size = 2
+
+# SQL (Flyway migrations)
+[*.sql]
+indent_style = space
+indent_size = 4
+
+# JSON
+[*.json]
+indent_style = space
+indent_size = 2
+
+# Shell / PowerShell
+[*.{sh,ps1}]
+indent_style = space
+indent_size = 4

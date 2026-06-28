@@ -1,0 +1,24 @@
+# Normalize line endings in the repo to LF
+* text=auto eol=lf
+
+# Java — LF in repo, CRLF on Windows checkout for IDE compatibility
+*.java text eol=crlf
+
+# SQL migrations — LF (cross-platform)
+*.sql text eol=lf
+
+# Thymeleaf templates — LF
+*.html text eol=lf
+
+# YAML — LF
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binary files — no line ending normalization
+*.jar binary
+*.class binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary

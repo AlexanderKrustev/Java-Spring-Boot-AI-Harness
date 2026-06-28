@@ -1,0 +1,35 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+*.swp
+*.swo
+
+# Spring Boot local config — NEVER commit secrets
+apps/api/src/main/resources/application-local.yml
+apps/api/src/main/resources/application-local.yaml
+
+# Environment files
+.env
+.env.local
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Flyway undo scripts (Flyway Teams feature — not committed in OSS builds)
+apps/api/src/main/resources/db/migration/U*.sql
